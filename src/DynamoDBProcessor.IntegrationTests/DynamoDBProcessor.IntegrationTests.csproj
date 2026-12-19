@@ -24,7 +24,7 @@
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
     <PackageReference Include="Serilog.Sinks.AwsCloudWatch" Version="4.4.42" />
-    <PackageReference Include="AWSSDK.Core" Version="4.0.0.5" />
+    <PackageReference Include="AWSSDK.Core" Version="4.0.3.3" />
   </ItemGroup>
 
   <ItemGroup>
